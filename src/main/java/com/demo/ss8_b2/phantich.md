@@ -1,0 +1,2 @@
+1. Lỗi nằm ở thứ tự các tham số trong phương thức saveEmployee.
+Trong Spring MVC, đối tượng BindingResult phải được đặt ngay sau đối tượng mà nó kiểm tra (đối tượng được đánh dấu bằng @Valid hoặc @Validated).
